@@ -1,25 +1,27 @@
 {
 	"name": "kiloview-decoder",
-	"version": "2.0.0",
-	"main": "index.js",
+	"version": "1.1.0",
+	"main": "src/main.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1",
 		"format": "prettier -w .",
-		"lint:raw": "eslint --ext .ts --ext .js --ignore-pattern dist --ignore-pattern pkg",
-		"lint": "yarn lint:raw ."
+		"package": "companion-module-build"
 	},
 	"license": "MIT",
-	"dependencies": {
-		"@companion-module/base": "^1.14.1"
-	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/kiloview-059/companion-module-kiloview-decoder.git"
+		"url": "git+https://github.com/bitfocus/companion-module-kiloview-decoder.git"
+	},
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.15.1"
 	},
 	"devDependencies": {
-		"@companion-module/tools": "^2.8.0",
-		"prettier": "^3.3.2"
+		"@companion-module/tools": "^2.9.1",
+		"prettier": "^3.10.2"
 	},
 	"prettier": "@companion-module/tools/.prettierrc.json",
-	"packageManager": "yarn@4.13.0"
+	"packageManager": "yarn@4.19.0"
 }
